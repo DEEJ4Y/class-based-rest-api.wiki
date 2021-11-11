@@ -10,3 +10,6 @@
 
 `router`: An instance of a custom `Router` class. If empty, the default `Router` which has basic CRUD operations, will be used.
 
+## Functions
+
+`getModelData`: Used to retrieve an object with the details in the `ModelData` instance.
