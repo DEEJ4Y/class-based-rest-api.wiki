@@ -1,5 +1,3 @@
-# Api class
-
 Used to create an API with a base route.
 
 ## Options
