@@ -8,4 +8,5 @@
 
 ### Optional
 
-`router`: An instance of a custom `Router` class. If empty, the default `Router` will be used.
+`router`: An instance of a custom `Router` class. If empty, the default `Router` which has basic CRUD operations, will be used.
+
