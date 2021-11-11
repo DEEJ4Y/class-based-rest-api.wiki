@@ -2,9 +2,9 @@
 
 ### Required
 
-`apiModel` **required**: A `mongoose.model` indicating the resource for CRUD operations to be performed.
+`apiModel`: A `mongoose.model` indicating the resource for CRUD operations to be performed.
 
-`modelName` **required**: A string representing the extended URL at which the resource can be accessed.
+`modelName`: A string representing the extended URL at which the resource can be accessed.
 
 ### Optional
 
