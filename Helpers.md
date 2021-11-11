@@ -26,7 +26,38 @@ Located in `middleware/SuccessfulResponse.js`, `SuccessfulResponse` can be used 
 ```js
 {
     success: true,
-    message: <message>,
-    data: <data>,
+    message: message,
+    data: data,
 }
+```
+
+`SuccessfulResponse` has a `buildResponse` function that sends the response. Make sure to call it after you instantiate your `SuccessfulResponse`.
+
+### Usage
+
+Import the class into your file.
+
+At the end of your controller function, use:
+
+```js
+new SuccessfulResponse(
+    res,
+    200,
+    "Your message with the response",
+    data
+).buildResponse()
+```
+
+## `ErrorResponse`
+
+The `ErrorResponse` class makes use of the custom `errorHandler` middleware to send a response if an error occurred.
+
+### Usage
+
+Import the class into your file.
+
+Inside a controller function:
+
+```js
+return next(new ErrorResponse("Your error message", 404))
 ```
